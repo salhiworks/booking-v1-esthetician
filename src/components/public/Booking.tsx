@@ -337,7 +337,7 @@ export function Booking() {
                       Choose a date and time
                     </h3>
                     <p className="mt-1 text-[15px] text-ink-muted">
-                      {service.name} · {formatDuration(service.duration_minutes)}. Times are shown in the studio’s local time.
+                      {sentenceCase(service.name)} · {formatDuration(service.duration_minutes)}. Times are shown in the studio’s local time.
                     </p>
                     <div className="mt-6">
                       {busy.status === 'error' ? (
